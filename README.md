@@ -1,0 +1,2 @@
+# dax-queries
+Practice purpose 
